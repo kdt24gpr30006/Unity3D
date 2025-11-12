@@ -80,6 +80,10 @@ PrefabInstance:
       propertyPath: m_Materials.Array.data[1]
       value: 
       objectReference: {fileID: 2100000, guid: 290a52b55e545284b9ba0f1fbcc32d9f, type: 2}
+    - target: {fileID: 5866666021909216657, guid: 0db13992833c21048bb6536029b4700d, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7667872513876651993, guid: 0db13992833c21048bb6536029b4700d, type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
