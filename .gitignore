@@ -10,3 +10,8 @@
 /.vs/Unity3D/v17
 /3DAction/Temp
 /.vs
+/action/.vs
+/action/Library
+/action/Logs
+/action/Temp/obj
+/action/UserSettings
