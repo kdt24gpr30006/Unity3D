@@ -261,6 +261,14 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3210198089784553464, guid: e1146beaed7efaa4fbae111cb7fb800b, type: 3}
+      propertyPath: rotSpeed
+      value: 1000
+      objectReference: {fileID: 0}
+    - target: {fileID: 3210198089784553464, guid: e1146beaed7efaa4fbae111cb7fb800b, type: 3}
+      propertyPath: dashSpeed
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3210198089784553464, guid: e1146beaed7efaa4fbae111cb7fb800b, type: 3}
       propertyPath: cameraTransform
       value: 
       objectReference: {fileID: 1589245845}
